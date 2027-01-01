@@ -1,45 +1,64 @@
 const rooms = [
   {
-    id: "mikocheni-studio", title: "Bright studio with study nook", area: "Mikocheni", type: "Studio",
-    rent: 280000, deposit: 150000, distance: 1.2, rooms: 1, image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85",
+    id: "njiro-studio", title: "Bright studio with study nook", area: "Njiro", type: "Studio",
+    rent: 280000, deposit: 150000, distance: 1.9, map: [-3.4301895, 36.7071096], rooms: 1, image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85",
     alt: "Bright compact studio room with a desk and a bed", facilities: ["Water included", "Secure gate", "Study desk", "Private bathroom"],
-    description: "A bright, tidy studio in a calm residential street. The room has a private bathroom, space for a study desk and a secure entrance. View and confirm details with the landlord before paying."
+    description: "Demonstration listing for Njiro. The example room has a private bathroom and study space. Confirm the exact address, availability, facilities and costs with the landlord before paying."
   },
   {
-    id: "sinza-single", title: "Quiet single room near shops", area: "Sinza", type: "Single",
-    rent: 180000, deposit: 100000, distance: 2.1, rooms: 1, image: "https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=1100&q=85",
+    id: "lemara-single", title: "Quiet single room near local shops", area: "Lemara", type: "Single",
+    rent: 180000, deposit: 100000, distance: 1.3, map: [-3.4145158, 36.6988050], rooms: 1, image: "https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=1100&q=85",
     alt: "Simple single bedroom with a window and neutral decor", facilities: ["Shared kitchen", "Water nearby", "Wardrobe space"],
-    description: "A simple single room close to everyday shops and public transport. Shared kitchen access is available. Ask the landlord to confirm current availability, utility arrangements and the exact location."
+    description: "Demonstration listing for Lemara. Shared kitchen access is shown as an example. Confirm current availability, utility arrangements and the exact location before arranging a visit."
   },
   {
-    id: "kijitonyama-shared", title: "Shared apartment, private bedroom", area: "Kijitonyama", type: "Shared",
-    rent: 220000, deposit: 220000, distance: 1.8, rooms: 1, image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85",
+    id: "engutoto-shared", title: "Shared apartment, private bedroom", area: "Engutoto", type: "Shared",
+    rent: 220000, deposit: 220000, distance: 1.1, map: [-3.4238946, 36.7094957], rooms: 1, image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85",
     alt: "Airy shared apartment living space with natural light", facilities: ["Furnished common area", "Wi-Fi ready", "Shared kitchen", "Water included"],
-    description: "A private bedroom in a shared apartment with a welcoming common area. A good fit for a student who prefers a shared home environment. Confirm who currently lives in the apartment before arranging a visit."
+    description: "Demonstration listing for Engutoto. The sample describes a private bedroom in a shared home. Confirm who lives there, the exact location and all costs before visiting."
   },
   {
-    id: "makumbusho-annex", title: "Self-contained annex", area: "Makumbusho", type: "Self-contained",
-    rent: 350000, deposit: 250000, distance: 2.7, rooms: 1, image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85",
+    id: "sakina-annex", title: "Self-contained annex", area: "Sakina", type: "Self-contained",
+    rent: 350000, deposit: 250000, distance: 8.7, map: [-3.3527984, 36.6612609], rooms: 1, image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85",
     alt: "Warmly lit small apartment interior with a sofa and dining table", facilities: ["Private bathroom", "Kitchenette", "Secure gate", "Water tank"],
-    description: "A private annex with a small kitchenette and separate bathroom. Check transport options to campus and ask whether utilities are included in the monthly rent."
+    description: "Demonstration listing for Sakina. This sample includes a kitchenette and separate bathroom. Check the actual route, transport options and whether utilities are included."
   },
   {
-    id: "mbezi-twin", title: "Twin room with garden access", area: "Mbezi", type: "Twin",
-    rent: 150000, deposit: 150000, distance: 3.4, rooms: 2, image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1100&q=85",
+    id: "mianzini-twin", title: "Twin room with garden access", area: "Mianzini", type: "Twin",
+    rent: 150000, deposit: 150000, distance: 7.1, map: [-3.3557370, 36.6844038], rooms: 2, image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1100&q=85",
     alt: "Two-bed room with simple furnishings and a bright window", facilities: ["Two beds", "Shared bathroom", "Outdoor space"],
-    description: "A budget-friendly twin room with space for two students. The displayed rent is per person. Contact the landlord to confirm what furnishings remain and whether the room is still available."
+    description: "Demonstration listing for Mianzini. The displayed rent is an example per person for a twin room. Contact the landlord to confirm the exact address, rent and availability."
   },
   {
-    id: "kimara-single", title: "Affordable room near the bus route", area: "Kimara", type: "Single",
-    rent: 130000, deposit: 100000, distance: 4.1, rooms: 1, image: "https://images.unsplash.com/photo-1617104678098-de229db51175?auto=format&fit=crop&w=1100&q=85",
-    alt: "Neat small bedroom with a bed and a desk beside the window", facilities: ["Bus route nearby", "Shared kitchen", "Secure compound"],
-    description: "A modest room close to a main bus route and local services. It is farther from campus, so compare daily transport costs as well as rent. Visit during daylight and verify the address."
+    id: "nanenane-single", title: "Affordable room near local services", area: "Nanenane", type: "Single",
+    rent: 130000, deposit: 100000, distance: null, map: null, rooms: 1, image: "https://images.unsplash.com/photo-1617104678098-de229db51175?auto=format&fit=crop&w=1100&q=85",
+    alt: "Neat small bedroom with a bed and a desk beside the window", facilities: ["Shared kitchen", "Secure compound", "Local services nearby"],
+    description: "Demonstration listing for Nanenane, included as an area named by local users. A matching map point could not be verified, so confirm the precise location and route to IAA with the landlord."
+  },
+  {
+    id: "corridor-studio", title: "Campus-area studio example", area: "Corridor, Themi", type: "Studio",
+    rent: 260000, deposit: 130000, distance: 0.4, map: [-3.4137208, 36.7101931], rooms: 1, image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85",
+    alt: "Compact studio room with a desk and bed", facilities: ["Study space", "Secure entrance", "Water nearby"],
+    description: "Demonstration listing for the Corridor / Themi area where OpenStreetMap places the IAA campus. The shown distance is only a rough area reference, not a measured property route."
+  },
+  {
+    id: "themi-mashariki-single", title: "Simple room in a residential area", area: "Themi Mashariki", type: "Single",
+    rent: 170000, deposit: 100000, distance: 1.3, map: [-3.4024276, 36.7139701], rooms: 1, image: "https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=1100&q=85",
+    alt: "Simple bedroom with a window and neutral decor", facilities: ["Shared kitchen", "Water nearby", "Secure compound"],
+    description: "Demonstration listing for Themi Mashariki. The distance is based on an approximate map reference point; check the actual route and property location."
+  },
+  {
+    id: "lemara-kati-room", title: "Room with a quiet study corner", area: "Lemara Kati", type: "Single",
+    rent: 190000, deposit: 120000, distance: 2.0, map: [-3.4014966, 36.6973492], rooms: 1, image: "https://images.unsplash.com/photo-1617104678098-de229db51175?auto=format&fit=crop&w=1100&q=85",
+    alt: "Neat bedroom with a desk beside the window", facilities: ["Study desk", "Shared kitchen", "Water nearby"],
+    description: "Demonstration listing for Lemara Kati. Confirm the exact street, route to IAA, current availability and all rental terms before making a decision."
   }
 ];
 
 const page = document.body.dataset.page || "home";
-const areas = [...new Set(rooms.map((room) => room.area))];
+const areas = ["Njiro", "Lemara", "Engutoto", "Sakina", "Mianzini", "Nanenane", "Corridor, Themi", "Themi Mashariki", "Lemara Kati"];
 const money = (amount) => new Intl.NumberFormat("en-TZ", { style: "currency", currency: "TZS", maximumFractionDigits: 0 }).format(Number(amount) || 0);
+const distanceText = (distance) => Number.isFinite(distance) ? `~${distance.toFixed(1)} km` : "Confirm exact distance";
 const stored = (key, fallback = []) => {
   try {
     const value = JSON.parse(localStorage.getItem(key) || "null");
@@ -59,7 +78,7 @@ function header() {
   document.querySelector("#site-header").innerHTML = `
     <header class="site-header">
       <div class="container nav-wrap">
-        <a class="brand" href="index.html" aria-label="ChumbaLink home"><span class="brand-mark" aria-hidden="true">⌂</span><span>ChumbaLink</span></a>
+        <a class="brand" href="index.html" aria-label="ChumbaLink home"><img class="brand-icon" src="favicon.svg" alt=""><span>ChumbaLink</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button>
         <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
           ${links.map(([label, href, key]) => `<a href="${href}" ${page === key ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
@@ -79,7 +98,7 @@ function footer() {
   document.querySelector("#site-footer").innerHTML = `
     <footer class="site-footer">
       <div class="container footer-main">
-        <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">⌂</span><span>ChumbaLink</span></a><p>A simpler way for IAA students to explore off-campus rooms, compare costs and contact landlords directly.</p></div>
+        <div><a class="brand" href="index.html"><img class="brand-icon" src="favicon.svg" alt=""><span>ChumbaLink</span></a><p>A simpler way for IAA students to explore off-campus rooms, compare costs and contact landlords directly.</p></div>
         <div><h2>Explore</h2><div class="footer-links"><a href="rooms.html">Browse rooms</a><a href="calculator.html">Move-in calculator</a><a href="list-room.html">List a room</a></div></div>
         <div><h2>Help &amp; safety</h2><div class="footer-links"><a href="about.html">About ChumbaLink</a><a href="contact.html">Contact or report a listing</a><a href="contact.html#safety">Room viewing safety</a></div></div>
       </div>
@@ -96,7 +115,7 @@ function roomCard(room) {
     </div>
     <div class="room-content">
       <div class="room-title-row"><div><h3><a href="room.html?id=${encodeURIComponent(room.id)}">${room.title}</a></h3><div class="room-location">${room.area} · ${room.type}</div></div><div class="price">${money(room.rent)}<small> / month</small></div></div>
-      <div class="room-facts"><span>⌖ ${room.distance.toFixed(1)} km to IAA</span><span>♧ ${room.facilities.length} facilities</span><span>${room.rooms === 2 ? "2 spaces" : "1 room"}</span></div>
+      <div class="room-facts"><span>⌖ ${distanceText(room.distance)} to IAA</span><span>♧ ${room.facilities.length} facilities</span><span>${room.rooms === 2 ? "2 spaces" : "1 room"}</span></div>
       <div class="room-actions"><span class="tag">Sample data</span><a class="button button-small" href="room.html?id=${encodeURIComponent(room.id)}">View room</a></div>
     </div>
   </article>`;
@@ -107,7 +126,7 @@ function renderHome() {
   return `
   <section class="hero"><div class="container hero-grid">
     <div><p class="eyebrow">A better start to campus life</p><h1>Find your room <span>near campus.</span></h1>
-      <p class="hero-copy">Compare student-friendly rooms around IAA by price, distance and essentials. Spend less time searching and more time getting ready for the semester.</p>
+      <p class="hero-copy">Compare student-friendly rooms around IAA Main Campus in Arusha by price, area and essentials. Spend less time searching and more time getting ready for the semester.</p>
       <form class="search-box" id="home-search">
         <label><span>Preferred area</span><select name="area"><option value="">All areas</option>${selectOptions}</select></label>
         <label><span>Monthly budget (TZS)</span><input name="maxPrice" type="number" min="0" step="10000" placeholder="e.g. 250,000"></label>
@@ -126,7 +145,7 @@ function renderHome() {
 }
 
 function renderRooms() {
-  return `<section class="page-hero"><div class="container"><p class="eyebrow">Room finder</p><h1>Browse available rooms</h1><p>Filter by area, monthly rent and room type. These sample listings are for demonstration and must be verified before visiting.</p></div></section>
+  return `<section class="page-hero"><div class="container"><p class="eyebrow">Room finder · Arusha</p><h1>Browse rooms near IAA Main Campus</h1><p>Filter by area, monthly rent and room type. Demo rooms are examples, not real vacancies. Distances are approximate map-reference estimates, not road routes or exact property measurements.</p></div></section>
   <section class="section"><div class="container browse-layout">
     <form class="filter-panel" id="room-filters"><h2>Refine your search</h2>
       <div class="field"><label for="filter-area">Area</label><select id="filter-area" name="area"><option value="">All areas</option>${areas.map((area) => `<option>${area}</option>`).join("")}</select></div>
@@ -144,16 +163,17 @@ function renderRoom() {
   const room = rooms.find((item) => item.id === id);
   if (!room) return `<section class="section"><div class="container empty-state"><h1>Room not found</h1><p>This room may have been removed or the link is incomplete.</p><a class="button" href="rooms.html">Browse rooms</a></div></section>`;
   const favorite = stored("chumbalink-favorites").includes(room.id);
-  return `<section class="page-hero"><div class="container"><p class="eyebrow">Room details · Demonstration listing</p><h1>${room.title}</h1><p>${room.area} · ${room.distance.toFixed(1)} km from IAA · ${room.type}</p></div></section>
+  const mapUrl = room.map ? `https://www.openstreetmap.org/?mlat=${room.map[0]}&mlon=${room.map[1]}#map=16/${room.map[0]}/${room.map[1]}` : "";
+  return `<section class="page-hero"><div class="container"><p class="eyebrow">Room details · Demonstration listing · Arusha</p><h1>${room.title}</h1><p>${room.area} · ${distanceText(room.distance)} from IAA · ${room.type}</p></div></section>
   <section class="section"><div class="container room-detail-grid">
     <div><img class="detail-image" src="${room.image}" alt="${room.alt}">
       <div class="content-card" style="margin-top:20px"><h2>About this room</h2><p>${room.description}</p><h3>Facilities</h3><ul class="amenity-list">${room.facilities.map((facility) => `<li>${facility}</li>`).join("")}</ul></div>
       <div class="notice" style="margin-top:18px"><strong>Safety first.</strong> Sample listing details are not independently verified. Visit in daylight, confirm the address and terms, and never send a deposit before seeing the room and verifying who you are paying.</div>
     </div>
-    <aside class="detail-info"><span class="tag">Sample listing</span><span class="price-large">${money(room.rent)} <small>/ month</small></span><p class="room-location">${room.area} · ${room.distance.toFixed(1)} km to IAA</p>
-      <div class="detail-facts"><div class="fact-box"><span>Room type</span><strong>${room.type}</strong></div><div class="fact-box"><span>Deposit shown</span><strong>${money(room.deposit)}</strong></div><div class="fact-box"><span>Distance to IAA</span><strong>${room.distance.toFixed(1)} km</strong></div><div class="fact-box"><span>Listing status</span><strong>Example</strong></div></div>
+    <aside class="detail-info"><span class="tag">Sample listing</span><span class="price-large">${money(room.rent)} <small>/ month</small></span><p class="room-location">${room.area} · ${distanceText(room.distance)} to IAA</p>
+      <div class="detail-facts"><div class="fact-box"><span>Room type</span><strong>${room.type}</strong></div><div class="fact-box"><span>Deposit shown</span><strong>${money(room.deposit)}</strong></div><div class="fact-box"><span>Approx. distance</span><strong>${distanceText(room.distance)}</strong></div><div class="fact-box"><span>Listing status</span><strong>Example</strong></div></div>
       <button class="button button-secondary" type="button" data-favorite="${room.id}" aria-pressed="${favorite}">${favorite ? "♥ Saved to favourites" : "♡ Save this room"}</button>
-      <div class="contact-actions"><a class="button button-orange" href="contact.html?room=${encodeURIComponent(room.id)}">Ask about this room</a><a class="text-link" href="contact.html?room=${encodeURIComponent(room.id)}&report=1">Report this listing</a><a class="text-link" href="calculator.html?rent=${room.rent}&deposit=${room.deposit}">Estimate move-in cost →</a></div>
+      <div class="contact-actions">${mapUrl ? `<a class="text-link" href="${mapUrl}" target="_blank" rel="noopener noreferrer">View approximate area on OpenStreetMap ↗</a>` : `<span class="form-hint">Map point for Nanenane could not be verified; confirm the exact location with the landlord.</span>`}<a class="button button-orange" href="contact.html?room=${encodeURIComponent(room.id)}">Ask about this room</a><a class="text-link" href="contact.html?room=${encodeURIComponent(room.id)}&report=1">Report this listing</a><a class="text-link" href="calculator.html?rent=${room.rent}&deposit=${room.deposit}">Estimate move-in cost →</a></div>
     </aside>
   </div></section>`;
 }
@@ -212,7 +232,8 @@ function renderAbout() {
       <article class="content-card"><p class="eyebrow">Business model canvas</p><h2>How value is delivered</h2><ul><li><strong>Customers:</strong> IAA-area students and landlords. <strong>Value:</strong> compare rooms before visiting; direct student reach.</li><li><strong>Channels:</strong> website, student groups, campus boards and social media. <strong>Relationships:</strong> self-service search and support.</li><li><strong>Revenue:</strong> free for students; proposed featured listing and local ad fees. <strong>Resources:</strong> site, data, developer and hosting.</li><li><strong>Activities:</strong> collect, verify and promote listings. <strong>Partners:</strong> landlords, student organisations, hosting provider and local businesses.</li><li><strong>Costs:</strong> domain, internet, hosting, field visits and promotion.</li></ul></article>
       <article class="content-card"><p class="eyebrow">Requirements &amp; stakeholders</p><h2>Built around real needs</h2><p>Students need affordable and accurate information; landlords want to fill vacancies; the administrator needs a maintainable service; student organisations care about safety.</p><ul><li>Search/filter listings and view details/contact options.</li><li>Calculate move-in cost and per-person rent.</li><li>Submit a listing, save favourites, and contact/report.</li><li>Responsive, usable, accessible, fast and privacy-aware.</li></ul></article>
     </div>
-    <div class="content-card" style="margin-top:18px"><p class="eyebrow">Sitemap</p><h2>Pages in this website</h2><ul class="sitemap"><li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="room.html?id=mikocheni-studio">Room details</a></li><li><a href="calculator.html">Cost calculator</a></li><li><a href="list-room.html">List a room</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="content-card" style="margin-top:18px"><p class="eyebrow">Sitemap</p><h2>Pages in this website</h2><ul class="sitemap"><li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="room.html?id=njiro-studio">Room details</a></li><li><a href="calculator.html">Cost calculator</a></li><li><a href="list-room.html">List a room</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="content-card" style="margin-top:18px"><p class="eyebrow">Arusha location references</p><h2>Areas around the main campus</h2><p>The search includes Njiro, Lemara, Engutoto, Sakina, Mianzini and Nanenane as requested, plus map-labelled nearby locations: Corridor / Themi, Themi Mashariki and Lemara Kati. Area points were cross-checked against <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> (© OpenStreetMap contributors, ODbL). Distances shown for sample rooms are rough straight-line estimates from representative area points; confirm the exact property and travel route. Nanenane is included from your local area list, but a matching map point could not be verified.</p></div>
     <div class="content-card" style="margin-top:18px"><p class="eyebrow">Project scope</p><h2>Prototype requirements</h2><p>Functional: display listings with rent/location/distance/facilities; search by area, price and type; show room details and contact options; calculate move-in cost and shared rent; validate room and contact forms; save favourites on-device. Non-functional: responsive layout, readable contrast and labels, keyboard access, quick loading, input validation, and consent before sharing landlord contacts.</p><p><strong>Value delivery:</strong> organised room information lets a student narrow the options, compare costs and contact a landlord before spending time and transport money on viewings. Administrator verification is part of the planned operating model; this static prototype does not perform verification.</p></div>
   </div></section>
   <section class="section soft-band"><div class="container"><div class="content-card"><p class="eyebrow">References</p><ul><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development">MDN Web Docs: Learn web development</a>.</li><li>Osterwalder, A., &amp; Pigneur, Y. (2010). <em>Business Model Generation</em>. Wiley.</li><li><a href="https://www.w3.org/TR/WCAG22/">W3C: Web Content Accessibility Guidelines (WCAG) 2.2</a>.</li></ul></div></div></section>`;
@@ -276,7 +297,7 @@ function applyRoomFilters() {
   let matches = rooms.filter((room) => (!area || room.area === area) && (!type || room.type === type) && room.rent <= maxPrice);
   if (sort === "low") matches.sort((a, b) => a.rent - b.rent);
   if (sort === "high") matches.sort((a, b) => b.rent - a.rent);
-  if (sort === "distance") matches.sort((a, b) => a.distance - b.distance);
+  if (sort === "distance") matches.sort((a, b) => (a.distance ?? Infinity) - (b.distance ?? Infinity));
   setRoomResults(matches);
 }
 
